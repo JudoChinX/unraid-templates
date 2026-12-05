@@ -21,7 +21,7 @@ The estimate is **a defensible range, not a measurement** — say so rather than
 the historical rows were built by; match their shape rather than inventing a new one.
 
 ```bash
-# 1. Get the fleet repo. On the admin node (n250) it is already there.
+# 1. Get the fleet repo. On the admin node (`admin`) it is already there.
 [ -d ~/Development/fleet ] && git -C ~/Development/fleet pull --ff-only \
   || git clone https://github.com/JudoChinX/fleet.git ~/Development/fleet
 
