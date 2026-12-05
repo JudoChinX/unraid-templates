@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with this repository.
 
-The JudoChinX Unraid XML container templates (rangarr, killarr, GitLab Runner).
+The JudoChinX Unraid XML container templates (rangarr, GitLab Runner).
 
 ## Close every substantial session with a time-saved estimate
 
@@ -25,14 +25,14 @@ the historical rows were built by; match their shape rather than inventing a new
 [ -d ~/Development/fleet ] && git -C ~/Development/fleet pull --ff-only \
   || git clone https://github.com/JudoChinX/fleet.git ~/Development/fleet
 
-# 2. Append ONE row at the end of the table in docs/agent-time-savings.md, six columns:
-#    | Date | Where | Work | Manual estimate | Session time | Saved |
+# 2. Append ONE row at the end of the table in docs/agent-time-savings.md, seven columns (leave API cost `—`):
+#    | Date | Where | Work | Manual estimate | Session time | Saved | API cost |
 #    Where = the node or repo the work targeted (this repo's name), not where the session ran.
-#    | 2026-09-09 | killarr | <what was done, and what was found doing it> | 3–5 h | ~1 h | 2–4 h |
+#    | 2026-09-09 | killarr | <what was done, and what was found doing it> | 3–5 h | ~1 h | 2–4 h | — |
 
 # 3. Land it. Never leave the row local.
 git -C ~/Development/fleet add docs/agent-time-savings.md
-git -C ~/Development/fleet commit -m "doc(agent-time-savings): log the <short description> session"
+git -C ~/Development/fleet commit -m "chg: Log the <short description> session in time savings."
 git -C ~/Development/fleet push origin HEAD:main
 ```
 
